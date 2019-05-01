@@ -2,6 +2,9 @@
 1) Streaming platform
 2) Healthcare related
 
-### Tech Stack:
-1) React
+### Tech:
+1) Reactjs
+2) Docker
+3) Go
+4) Spring
 
